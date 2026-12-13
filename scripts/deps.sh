@@ -35,7 +35,7 @@ fi
 
 echo "[1/6] System dependencies (ffmpeg, sox)..."
 sudo apt-get update
-sudo apt-get install -y ffmpeg sox libsox-fmt-all
+sudo apt-get install -y ffmpeg sox libsox-fmt-all libnvrtc12
 
 echo "[2/6] Create venv (if missing) + upgrade pip tooling..."
 if [[ ! -d "$VENV" ]]; then
